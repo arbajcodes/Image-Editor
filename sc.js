@@ -112,6 +112,7 @@ imageInput.addEventListener("change", (e) => {
 })
 
 function applyFilter() {
+    if(!image) return
     canvasCtx.clearRect(0, 0, imageCanvas.width, imageCanvas.height)
     canvasCtx.filter = `
     brightness(${filters.brightness.value}${filters.brightness.unit})
